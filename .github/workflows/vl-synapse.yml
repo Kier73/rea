@@ -25,7 +25,7 @@ jobs:
 
   dispatch:
     if: github.event_name == 'push'
-    uses: Kier73/In-Formation-Space/.github/workflows/vl-synapse-dispatch-reusable.yml@main
+    uses: Kier73/In-Formation-Space/.github/workflows/vl-synapse-dispatch-reusable.yml@1d763d3410effbf66e5e13e65022d8730de5099f
     with:
       source_repository: ${{ github.repository }}
       source_sha: ${{ github.sha }}
